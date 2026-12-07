@@ -33,4 +33,4 @@ The extension is not directed at children and collects no personal information f
 If this policy changes, the new version will be posted at this address with a new effective date.
 
 ## Contact
-Questions: open an issue at https://github.com/Jihgg/lyricpeakandroid/issues
+Questions: open an issue at https://github.com/Pratham-barde/lyricpeakandroid/issues
