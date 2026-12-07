@@ -1,8 +1,8 @@
-# Lyflow — Privacy Policy
+# Lypeak — Privacy Policy
 
 **Effective date:** 7 December 2026
 
-Lyflow is a browser extension that shows animated, time-synced lyrics full-screen on the YouTube Music web player (music.youtube.com). This policy explains what it does with your data. In short: it collects nothing about you, has no accounts, and sends only the song you are playing to a public lyrics database.
+Lypeak is a browser extension that shows animated, time-synced lyrics full-screen on the YouTube Music web player (music.youtube.com). This policy explains what it does with your data. In short: it collects nothing about you, has no accounts, and sends only the song you are playing to a public lyrics database.
 
 ## What the extension reads
 When you play a song on music.youtube.com, the extension reads the song's **title, artist, album name, cover-art image address and length** from the page, and the player's current playback position, so the words can follow the music. It does not read your account, your history, your playlists, your searches or any other page content.
